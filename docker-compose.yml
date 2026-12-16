@@ -1,0 +1,15 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: hikes-db
+    environment:
+      POSTGRES_USER: hikes
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: hikes
+    ports:
+      - "5433:5432"
+    volumes:
+      - hikes_data:/var/lib/postgresql/data
+
+volumes:
+  hikes_data:

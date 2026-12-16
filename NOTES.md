@@ -1,0 +1,1 @@
+Windows PowerShell 5.1 converts piped text to ASCII, which silently replaced macrons in Māori place names with ?. I fixed it by copying the file into the container and loading it with psql -f.
