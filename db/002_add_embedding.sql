@@ -1,0 +1,1 @@
+ALTER TABLE hikes ADD COLUMN embedding vector(768);

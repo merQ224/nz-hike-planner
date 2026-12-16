@@ -7,9 +7,18 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_DB: hikes
     ports:
-      - "5433:5432"
+      - "127.0.0.1:5433:5432"        # only reachable from this laptop
     volumes:
       - hikes_data:/var/lib/postgresql/data
 
+  ollama:
+    image: ollama/ollama:latest
+    container_name: hikes-ollama
+    ports:
+      - "127.0.0.1:11434:11434"      # Ollama's API local
+    volumes:
+      - ollama_models:/root/.ollama
+
 volumes:
   hikes_data:
+  ollama_models:
