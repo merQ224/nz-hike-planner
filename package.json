@@ -1,0 +1,29 @@
+{
+  "name": "nz-hike-planner",
+  "version": "1.0.0",
+  "description": "A small personal learning project: ask a question like *\"a moderate hike near Auckland under 3 hours with good views\"* and get an answer drawn from my own set of New Zealand hikes, with the sources named.",
+  "main": "index.js",
+  "scripts": {
+    "embed": "node --env-file=.env scripts/embed.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/merQ224/nz-hike-planner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/merQ224/nz-hike-planner/issues"
+  },
+  "homepage": "https://github.com/merQ224/nz-hike-planner#readme",
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "typescript": "^7.0.2"
+  }
+}
