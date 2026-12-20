@@ -4,7 +4,8 @@
   "description": "A small personal learning project: ask a question like *\"a moderate hike near Auckland under 3 hours with good views\"* and get an answer drawn from my own set of New Zealand hikes, with the sources named.",
   "main": "index.js",
   "scripts": {
-    "embed": "node --env-file=.env scripts/embed.ts"
+    "embed": "node --env-file=.env scripts/embed.ts",
+    "search": "node --env-file=.env scripts/search.ts"
   },
   "repository": {
     "type": "git",
